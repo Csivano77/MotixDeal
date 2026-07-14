@@ -1,0 +1,6 @@
+{
+  "name": "Motixdrive Live",
+  "description": "Social Commerce d'auto in tempo reale con annunci live dei dealer, caroselli animati Ken Burns, schede tecniche interattive stile AutoScout24 e comparatore.",
+  "requestFramePermissions": ["geolocation", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

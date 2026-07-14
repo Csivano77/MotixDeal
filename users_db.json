@@ -1,0 +1,67 @@
+{
+  "users": {
+    "admin-1": {
+      "id": "admin-1",
+      "email": "soundworks2005@gmail.com",
+      "password": "admin",
+      "nome": "Amministratore Motix",
+      "telefono": "+39 02 1234567",
+      "concessionaria": "Motix Concessionaria",
+      "role": "admin",
+      "favorites": [],
+      "followedDealers": [],
+      "comparisons": []
+    },
+    "user-1": {
+      "id": "user-1",
+      "email": "demo@motix.it",
+      "password": "demo",
+      "nome": "Demo Venditore",
+      "telefono": "+39 345 6789012",
+      "concessionaria": "Demo Car Group",
+      "role": "user",
+      "favorites": [],
+      "followedDealers": [],
+      "comparisons": []
+    }
+  },
+  "viewStats": {
+    "totalViews": 415,
+    "dealerPageClicks": 84,
+    "callsStarted": 19,
+    "whatsappStarted": 32,
+    "leadsSent": 11,
+    "anonymousVisits": 148,
+    "registeredVisits": 38,
+    "totalPlatformSeconds": 52190,
+    "platformSessionCount": 186,
+    "totalFeedSeconds": 30746,
+    "totalFeedCount": 414,
+    "feedItemStayStats": {
+      "Fiat 500 Hybrid": {
+        "totalSeconds": 840,
+        "viewCount": 62
+      },
+      "Alfa Romeo Tonale": {
+        "totalSeconds": 1210,
+        "viewCount": 48
+      },
+      "Jeep Renegade 1.6": {
+        "totalSeconds": 980,
+        "viewCount": 35
+      },
+      "Audi A3 Sportback": {
+        "totalSeconds": 1540,
+        "viewCount": 55
+      },
+      "BMW Serie 1": {
+        "totalSeconds": 1120,
+        "viewCount": 40
+      },
+      "Ford Fiesta": {
+        "totalSeconds": 8646,
+        "viewCount": 2
+      }
+    }
+  }
+}
